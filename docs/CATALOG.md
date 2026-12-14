@@ -43,6 +43,7 @@
 | `gids/sap_object_name` | `SapObjectName` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/saved_run_id` | `SavedRunId` | `String` | `from_wire`, `value`, `compare` | Identity of one saved analysis-results run, a GUID minted by its caller. |
 | `gids/section_id` | `SectionId` | `String` | `from_wire`, `value`, `compare` | - |
+| `gids/selection_folder_id` | `SelectionFolderId` | `String` | `from_wire`, `value`, `compare` | A model-scoped folder for saved selections, distinct from a card ID. |
 | `gids/selection_record_id` | `SelectionRecordId` | `String` | `from_wire`, `value`, `compare` | One captured selection in the selection history, recent or saved. |
 | `gids/snapshot_revision_id` | `SnapshotRevisionId` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/source_capture_id` | `SourceCaptureId` | `String` | `from_wire`, `value`, `compare` | Nonsecret opaque lookup handle naming the exact displayed IFC or analysis capture. |
