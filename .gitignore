@@ -4,14 +4,16 @@
 /build
 erl_crash.dump
 
-# The owner-approved library rules and work history are versioned.
+# Local-only project management — never publish
 /docs/*
 !/docs/CATALOG.md
-!/docs/devlog/
 CLAUDE.md
 .claude/
 .codex/
 .grok/
+.serena/
+.mcp.json
+_scratch/
 
 # OS / editor
 .DS_Store
@@ -29,7 +31,3 @@ Thumbs.db
 !.env.example
 *.pem
 *.key
-
-# Local gate bytecode and editor state.
-.serena/
-__pycache__/
