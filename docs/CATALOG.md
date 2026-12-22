@@ -4,9 +4,13 @@
 
 | Module | Brand type | Primitive | Exported operations | Type doc |
 | --- | --- | --- | --- | --- |
+| `gids/analysis_capture_identity` | `AnalysisCaptureIdentity` | `String` | `from_wire`, `value`, `compare` | It names a capture's record and forces together, never a model revision. |
 | `gids/annotation_id` | `AnnotationId` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/batch_operation_id` | `BatchOperationId` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/bim_addition_name` | `BimAdditionName` | `String` | `from_wire`, `value`, `compare` | - |
+| `gids/board_model_id` | `BoardModelId` | `String` | `from_wire`, `value`, `compare` | One model of a team board project, the same over all its releases. |
+| `gids/board_project_id` | `BoardProjectId` | `String` | `from_wire`, `value`, `compare` | One project of the team board. |
+| `gids/board_release_id` | `BoardReleaseId` | `String` | `from_wire`, `value`, `compare` | One release of a team board project, which holds a revision of a model. |
 | `gids/combo_name` | `ComboName` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/data_key` | `DataKey` | `Int` | `from_wire`, `value`, `compare` | - |
 | `gids/definition_id` | `DefinitionId` | `String` | `from_wire`, `value`, `compare` | - |
@@ -48,6 +52,7 @@
 | `gids/snapshot_revision_id` | `SnapshotRevisionId` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/source_capture_id` | `SourceCaptureId` | `String` | `from_wire`, `value`, `compare` | Nonsecret opaque lookup handle naming the exact displayed IFC or analysis capture. |
 | `gids/source_target_id` | `SourceTargetId` | `String` | `from_wire`, `value`, `compare` | Nonsecret opaque lookup handle naming a source choice. |
+| `gids/stored_model_revision_id` | `StoredModelRevisionId` | `String` | `from_wire`, `value`, `compare` | A replaced model has another one, whatever its content. |
 | `gids/story_name` | `StoryName` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/template_name` | `TemplateName` | `String` | `from_wire`, `value`, `compare` | - |
 | `gids/view_name` | `ViewName` | `String` | `from_wire`, `value`, `compare` | - |
