@@ -44,3 +44,16 @@ refused by the Rust boundary before the trusted wire seam.
 Acceptance covers exact round-trip, distinctness, case-sensitive equality,
 lexical ordering, the malformed-trusted-input controls and one generated catalog
 row per new type. Existing brands and their APIs are unchanged.
+
+## Team board and analysis capture identity mirrors
+
+Contract: `feat.ids.board-identities.v1`, in progress; struct-core owns the entry.
+Inputs are trusted wire strings Rust has checked to be nonempty and unpadded. The
+outputs are the distinct types `AnalysisCaptureIdentity`, `StoredModelRevisionId`,
+`BoardProjectId`, `BoardReleaseId` and `BoardModelId`, one module each, with
+`from_wire`, `value` and `compare`. A capture's content, a stored model's revision
+and a board model never stand for one another, even with equal text.
+
+Rewrapping is total and keeps malformed text; nothing is minted, parsed or looked
+up here. Acceptance covers exact round trip, case-sensitive equality, lexical
+order and one generated catalog row per type.
